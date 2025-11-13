@@ -123,3 +123,17 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 CSRF_TRUSTED_ORIGINS = [
 "https://8000-jona0-prog-p16-gm1kijbhe5.app.codeanywhere.com",
 ]
+
+INSTALLED_APPS = [
+'django.contrib.admin',
+'django.contrib.auth',
+'django.contrib.contenttypes',
+'django.contrib.sessions',
+'django.contrib.messages',
+'django.contrib.staticfiles',
+'core', #Agregamos el core
+'addon1', #Agregamos el addon1
+'addon2', #Agregamos el addon2
+]
+
+STATIC_URL = '/static/'

@@ -1,6 +1,5 @@
-form django.urls import path
-forom . import views 
-
-urlpatterns =[
-    path("", views.home, name="addon1_home")
+from django.urls import path
+from . import views
+urlpatterns = [
+    path("", views.home, name="addon1_home"),
 ]
